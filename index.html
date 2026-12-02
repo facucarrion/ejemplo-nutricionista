@@ -3,798 +3,343 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Lucía Ferreira · Nutricionista | Alimentate bien, viví mejor</title>
+    <title>Nutricionista en Córdoba | Sitio de demostración</title>
+    <meta name="description" content="Demo de sitio web para nutricionistas: servicios, modalidad de atención, preguntas frecuentes y turnos por WhatsApp." />
+    <meta name="theme-color" content="#f8f6f2" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
     <link
-      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Nunito+Sans:wght@400;600;700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="./style.css" />
-  </head>
+    </head>
   <body>
-    <!-- URGENCY BAR -->
     <div class="urgency-bar" style="margin-top: 0">
-      🌿 <strong>Solo quedan 4 turnos disponibles este mes.</strong>
-      <span>¡No pierdas tu lugar!</span>
+      <strong>Sitio de demostración con datos ficticios.</strong>
+      <span><a href="https://wa.me/5493571457461?text=Hola%2C%20vi%20la%20demo%20de%20sitio%20web%20para%20nutricionistas%20y%20me%20interesa%20una." target="_blank" style="color: inherit; text-decoration: underline">¿Querés una? Escribime</a></span>
     </div>
 
     <!-- NAV -->
     <nav>
       <div class="nav-inner">
-        <a href="#" class="nav-logo">Lucía Ferreira <span>·</span> Nut.</a>
+        <a href="#" class="nav-logo">Lucía Ferreira <span>·</span> Nutricionista</a>
         <ul class="nav-links">
           <li><a href="#servicios">Servicios</a></li>
-          <li><a href="#testimonios">Resultados</a></li>
+          <li><a href="#confianza">Opiniones</a></li>
           <li><a href="#sobre">Sobre mí</a></li>
-          <li><a href="#faq">FAQ</a></li>
-          <li><a href="#cta-final" class="nav-cta btn">Reservar turno →</a></li>
+          <li><a href="#map">Ubicación</a></li>
+          <li><a href="#faq">Preguntas frecuentes</a></li>
+          <li><a href="#cta-final" class="nav-cta btn">Pedir turno →</a></li>
         </ul>
         <button class="hamburger" aria-label="Menú">☰</button>
       </div>
     </nav>
 
     <!-- ════════════════════════════════
-     1. HERO
+         1. HERO
     ════════════════════════════════ -->
-    <section style="padding-top: 48px; background: var(--crema)">
-      <div class="container">
-        <div id="hero">
-          <div class="hero-left">
-            <div class="hero-sup">
-              <div class="hero-dot"></div>
-              <span>Nutricionista certificada · +7 años de experiencia</span>
-            </div>
-            <h1>
-              Comé rico,<br />sentite bien,
-              <em>cambiá tu vida.</em>
-            </h1>
-            <p class="hero-sub">
-              Sin dietas imposibles ni alimentos prohibidos. Te ayudo a
-              construir un plan de alimentación
-              <strong>que funciona para tu vida real</strong>, con
-              acompañamiento personalizado de principio a fin.
-            </p>
-            <div class="hero-ctas">
-              <a href="#cta-final" class="btn btn-primary btn-lg"
-                >Reservá tu consulta gratuita →</a
-              >
-              <a href="#servicios" class="btn btn-secondary">Ver servicios</a>
-            </div>
-            <div class="hero-trust">
-              <div class="trust-item">
-                <div class="trust-num">+500</div>
-                <div class="trust-label">pacientes acompañados</div>
+    <main>
+      <section style="background: var(--crema)">
+        <div class="container">
+          <div id="hero">
+            <div class="hero-left">
+              <div class="hero-sup"><span>• Nutricionista • Presencial y online</span></div>
+              <h1>Comé rico,<br />sentite bien y <em>cambiá tus hábitos.</em></h1>
+              <p class="hero-sub">
+                Planes de alimentación adaptados a tu rutina, tus gustos y tus objetivos.
+                <strong>Sin dietas imposibles.</strong>
+                Atención presencial en Córdoba y online.
+              </p>
+              <div class="hero-ctas">
+                <a href="#cta-final" class="btn btn-primary btn-lg">Pedir un turno →</a>
+                <a href="#servicios" class="btn btn-secondary">Ver servicios</a>
               </div>
-              <div class="trust-item">
-                <div class="trust-num">7</div>
-                <div class="trust-label">años de experiencia</div>
-              </div>
-              <div class="trust-item">
-                <div class="trust-num">97%</div>
-                <div class="trust-label">recomiendan el servicio</div>
+              <div class="hero-trust">
+                <div class="trust-item"><div class="trust-num">1 a 1</div><div class="trust-label">seguimiento personalizado</div></div>
+                <div class="trust-item"><div class="trust-num">2</div><div class="trust-label">modalidades de atención</div></div>
               </div>
             </div>
-          </div>
-          <div class="hero-right">
-            <div class="hero-img-wrap">
-              <div class="hero-img-placeholder">
-                <div class="icon-person">👩‍⚕️</div>
-                <p>Lic. Lucía Ferreira</p>
-              </div>
-              <div class="hero-card-float card-1">
-                <div class="card-icon">⭐</div>
-                <div class="card-text">
-                  <strong>Atención personalizada</strong>
-                  <span>Plan adaptado a vos</span>
-                </div>
-              </div>
-              <div class="hero-card-float card-2">
-                <div class="card-icon">✅</div>
-                <div class="card-text">
-                  <strong>Primera consulta</strong>
-                  <span>Totalmente gratuita</span>
+            <div class="hero-right">
+              <div class="hero-img-wrap">
+                <div class="hero-img-placeholder">
+                  <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=900&q=75&auto=format&fit=crop" alt="Plato saludable con vegetales (foto de ejemplo)" />
                 </div>
               </div>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- ════════════════════════════════
-     2. PROBLEMAS
-════════════════════════════════ -->
-    <section id="problemas" class="section">
-      <div class="container">
-        <div class="badge">¿Te sentís identificado/a?</div>
-        <h2>¿Alguna vez te pasó esto?</h2>
-        <p class="section-sub">
-          Si dijiste que sí a alguna de estas situaciones, estás en el lugar
-          correcto.
-        </p>
-        <div class="problemas-grid">
-          <div class="problema-card reveal">
-            <div class="problema-emoji">😵‍💫</div>
-            <div class="problema-check"></div>
-            <h4>No sabés qué comer</h4>
-            <p>
-              Hay tanta información contradictoria que terminás sin hacer nada o
-              cayendo en lo mismo de siempre.
-            </p>
+      <!-- ════════════════════════════════
+         2. SERVICIOS
+    ════════════════════════════════ -->
+      <section id="servicios" class="section">
+        <div class="container">
+          <div style="text-align: center; max-width: 640px; margin: 0 auto">
+            <div class="badge ">Servicios</div>
+            <h2>Un plan según lo que necesites</h2>
+            <p style="margin-top: 14px">Cada persona es distinta. Lo definimos juntos en la primera consulta.</p>
           </div>
-          <div class="problema-card reveal reveal-delay-1">
-            <div class="problema-emoji">🔄</div>
-            <div class="problema-check"></div>
-            <h4>Probaste mil dietas sin resultado</h4>
-            <p>
-              Bajás un poco, lo recuperás al mes. El clásico efecto rebote que
-              nadie quiere.
-            </p>
-          </div>
-          <div class="problema-card reveal reveal-delay-2">
-            <div class="problema-emoji">😩</div>
-            <div class="problema-check"></div>
-            <h4>No tenés energía ni motivación</h4>
-            <p>
-              Llega el mediodía y ya estás agotado/a. La alimentación afecta más
-              de lo que pensás.
-            </p>
-          </div>
-          <div class="problema-card reveal reveal-delay-3">
-            <div class="problema-emoji">🍕</div>
-            <div class="problema-check"></div>
-            <h4>Comés mal cuando estás estresado/a</h4>
-            <p>
-              El trabajo, el estrés, la ansiedad… todo termina en el plato de la
-              peor manera.
-            </p>
-          </div>
-          <div class="problema-card reveal reveal-delay-2">
-            <div class="problema-emoji">🤷</div>
-            <div class="problema-check"></div>
-            <h4>No llegás a tus objetivos físicos</h4>
-            <p>
-              Entrenás, pero la alimentación no acompaña. El resultado no llega
-              y la frustración crece.
-            </p>
-          </div>
-          <div class="problema-card reveal reveal-delay-3">
-            <div class="problema-emoji">😶</div>
-            <div class="problema-check"></div>
-            <h4>Tus análisis no son los mejores</h4>
-            <p>
-              Colesterol, glucosa, presión. Sabés que hay que cambiar pero no
-              sabés por dónde empezar.
-            </p>
-          </div>
-        </div>
-        <div class="problemas-cta-wrap reveal">
-          <p>Todos estos problemas tienen solución. Y yo te puedo ayudar.</p>
-          <a href="#cta-final" class="btn btn-tierra">Quiero empezar ahora →</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ════════════════════════════════
-     3. SOLUCIÓN
-════════════════════════════════ -->
-    <section id="solucion" class="section">
-      <div class="container">
-        <div class="solucion-inner">
-          <div class="solucion-img">
-            🥗
-            <div style="font-size: 1rem; color: var(--verde); font-weight: 500">
-              Tu nueva relación con la comida
+          <div class="servicios-grid" style="margin-top: 52px">
+            <div class="servicio-card azul-card reveal">
+              <div class="serv-icon azul-bg">&#x1F957;</div>
+              <h3>Plan nutricional</h3>
+              <p>Un plan armado según tu rutina, tus gustos y tus objetivos.</p>
+            </div>
+            <div class="servicio-card azul-card reveal reveal-delay-1">
+              <div class="serv-icon azul-bg">&#x1F3C3;</div>
+              <h3>Nutrición deportiva</h3>
+              <p>Alimentación para entrenar mejor, recuperarte y cuidar tu composición corporal.</p>
+            </div>
+            <div class="servicio-card azul-card reveal reveal-delay-2">
+              <div class="serv-icon azul-bg">&#x1FA7A;</div>
+              <h3>Nutrición clínica</h3>
+              <p>Acompañamiento en diabetes, colesterol, hipertensión y celiaquía, junto a tu médico.</p>
+            </div>
+            <div class="servicio-card azul-card reveal">
+              <div class="serv-icon azul-bg">&#x1F9EA;</div>
+              <h3>Análisis e indicadores</h3>
+              <p>Revisión de estudios y medidas para ajustar el plan con datos.</p>
+            </div>
+            <div class="servicio-card azul-card reveal reveal-delay-1">
+              <div class="serv-icon azul-bg">&#x1F4BC;</div>
+              <h3>Charlas y empresas</h3>
+              <p>Talleres de alimentación para instituciones y equipos de trabajo.</p>
+            </div>
+            <div class="servicio-card azul-card reveal reveal-delay-2">
+              <div class="serv-icon azul-bg">&#x1F4BB;</div>
+              <h3>Consulta online</h3>
+              <p>La misma atención por videollamada, desde donde estés.</p>
             </div>
           </div>
-          <div class="solucion-content">
-            <div class="badge">Mi enfoque</div>
-            <h2>
-              Una nutrición que se adapta a
-              <em class="italic verde">tu vida</em>, no al revés
-            </h2>
-            <p style="margin-top: 16px; margin-bottom: 8px">
-              Olvidate de los planes genéricos copiados de internet. Trabajo con
-              vos de forma <strong>100% personalizada</strong>, escuchando tus
-              hábitos, tus gustos, tu historia y tus objetivos reales.
-            </p>
-            <p>
-              El objetivo no es que aguantes una dieta unas semanas. El objetivo
-              es que aprendas a comer bien para siempre, sin sufrirla.
-            </p>
-            <ul class="diferencial-list">
-              <li class="diferencial-item reveal">
-                <div class="dif-icon">🎯</div>
-                <div class="dif-text">
-                  <strong>Plan 100% personalizado</strong>
-                  <span
-                    >Diseñado según tu cuerpo, tu rutina y tus gustos. No es una
-                    plantilla, es tuyo.</span
-                  >
-                </div>
-              </li>
-              <li class="diferencial-item reveal reveal-delay-1">
-                <div class="dif-icon">📲</div>
-                <div class="dif-text">
-                  <strong>Seguimiento continuo</strong>
-                  <span
-                    >No desaparezco después de la primera consulta. Te acompaño
-                    en cada etapa.</span
-                  >
-                </div>
-              </li>
-              <li class="diferencial-item reveal reveal-delay-2">
-                <div class="dif-icon">🧠</div>
-                <div class="dif-text">
-                  <strong>Enfoque realista y sostenible</strong>
-                  <span
-                    >Sin alimentos prohibidos, sin pasar hambre. Cambios que
-                    podés mantener en el tiempo.</span
-                  >
-                </div>
-              </li>
-              <li class="diferencial-item reveal reveal-delay-3">
-                <div class="dif-icon">❤️</div>
-                <div class="dif-text">
-                  <strong>Atención con empatía</strong>
-                  <span
-                    >Sé lo difícil que es cambiar hábitos. Trabajo desde la
-                    comprensión, sin juicios.</span
-                  >
-                </div>
-              </li>
-            </ul>
+          <div style="background: var(--verde-palido); border-radius: var(--radio-lg); padding: 28px 32px; margin-top: 28px; display: flex; gap: 20px; flex-wrap: wrap; align-items: center" class="reveal">
+            <div style="flex: 1; min-width: 200px">
+              <h3 style="font-size: 1.1rem; margin-bottom: 6px">Certificados y formularios</h3>
+              <p style="font-size: 0.87rem">Constancias e informes nutricionales para presentar donde te los pidan.</p>
+            </div>
+            <a href="#cta-final" class="btn btn-primary" style="white-space: nowrap; flex-shrink: 0">Consultar</a>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- ════════════════════════════════
-     4. SERVICIOS
-════════════════════════════════ -->
-    <section id="servicios" class="section">
-      <div class="container">
-        <div class="section-header">
-          <div class="badge">Lo que ofrezco</div>
-          <h2>Servicios diseñados<br />para cada necesidad</h2>
-          <p>
-            Elegí el que mejor se adapta a donde estás hoy. Podés comenzar con
-            una consulta gratuita para orientarte.
-          </p>
-        </div>
-        <div class="servicios-grid">
-          <div class="servicio-card reveal">
-            <div class="s-badge">Ideal para empezar</div>
-            <div class="servicio-icon">🌱</div>
-            <h3>Consulta Inicial Gratuita</h3>
-            <p>
-              Una charla de 20 min para conocernos, entender tus objetivos y ver
-              cómo puedo ayudarte.
-            </p>
-            <ul class="servicio-beneficios">
-              <li class="servicio-beneficio">Sin compromiso ni pago</li>
-              <li class="servicio-beneficio">
-                Evaluación de tu situación actual
-              </li>
-              <li class="servicio-beneficio">
-                Orientación inicial personalizada
-              </li>
-            </ul>
+      <!-- ════════════════════════════════
+         3. SOCIAL PROOF / OPINIONES
+    ════════════════════════════════ -->
+      <section id="confianza" class="section" style="background: var(--crema)">
+        <div class="container">
+          <div style="text-align: center; max-width: 640px; margin: 0 auto">
+            <div class="badge badge-azul">Opiniones de ejemplo</div>
+            <h2>Así se ven las opiniones de tus pacientes</h2>
+            <p style="margin-top: 14px">Textos de muestra. En tu web van las opiniones reales.</p>
           </div>
-          <div class="servicio-card featured reveal reveal-delay-1">
-            <div
-              class="s-badge"
-              style="background: rgba(255, 255, 255, 0.25); color: white"
+          <div class="confianza-grid" style="margin-top: 48px">
+            <div class="testimonio-card reveal">
+              <div class="testi-stars">★★★★★</div>
+              <p class="testi-texto">"Pude organizar las comidas de la semana sin complicarme. El seguimiento me ayudó mucho."</p>
+              <div class="testimonio-footer"><div class="testi-autor">Paciente de ejemplo</div></div>
+            </div>
+            <div class="testimonio-card reveal reveal-delay-1">
+              <div class="testi-stars">★★★★★</div>
+              <p class="testi-texto">"Me explicó todo de forma clara y armamos un plan que se adapta a mis horarios."</p>
+              <div class="testimonio-footer"><div class="testi-autor">Paciente de ejemplo</div></div>
+            </div>
+            <div class="testimonio-card reveal reveal-delay-2">
+              <div class="testi-stars">★★★★★</div>
+              <p class="testi-texto">"Aprendí a comer mejor sin sentir que estaba haciendo dieta."</p>
+              <div class="testimonio-footer"><div class="testi-autor">Paciente de ejemplo</div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ════════════════════════════════
+         4. SOBRE MÍ
+    ════════════════════════════════ -->
+      <section id="sobre" class="section" style="background: var(--blanco)">
+        <div class="container">
+          <div class="sobre-inner">
+            <div class="sobre-img-wrap reveal">
+              <div class="sobre-img-placeholder">
+                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&q=75&auto=format&fit=crop" alt="Retrato de la nutricionista (foto de ejemplo)" loading="lazy" />
+              </div>
+            </div>
+            <div class="sobre-content reveal reveal-delay-1">
+              <div class="badge badge-azul">Sobre mí</div>
+              <h2>Hola, soy Lucía</h2>
+              <p style="margin-top: 16px">Soy Licenciada en Nutrición. Acompaño a personas que quieren comer mejor sin vivir a dieta.</p>
+              <p>Trabajo con <strong>planes personalizados</strong>: partimos de lo que ya comés y hacemos cambios que puedas sostener.</p>
+              <p>Atiendo en consultorio y también <strong>online</strong>.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ════════════════════════════════
+         5. MODALIDAD DE ATENCIÓN
+    ════════════════════════════════ -->
+      <section id="modalidad" class="section">
+        <div class="container">
+          <div style="text-align: center; max-width: 640px; margin: 0 auto">
+            <div class="badge ">Modalidad de atención</div>
+            <h2>Como te quede mejor</h2>
+            <p style="margin-top: 14px">Elegís cómo y desde dónde trabajamos.</p>
+          </div>
+          <div class="modalidad-grid">
+            <div class="modalidad-card reveal">
+              <span class="modal-icon">&#x1FA91;</span>
+              <h3>Presencial</h3>
+              <p>Consultorio en Nueva Córdoba, para la primera consulta y las mediciones.</p>
+            </div>
+            <div class="modalidad-card reveal reveal-delay-1">
+              <span class="modal-icon">&#x1F4BB;</span>
+              <h3>Online</h3>
+              <p>Videollamada desde donde estés, para el país y el exterior.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ════════════════════════════════
+         6. OBRAS SOCIALES
+    ════════════════════════════════ -->
+      <section id="obras">
+        <div class="container obras-inner">
+          <h3>Cobertura</h3>
+          <div class="obras-logos">
+            <span class="obra-badge">Atención particular</span>
+            <span class="obra-badge">Factura para reintegro</span>
+            <span class="obra-badge">Consultá por tu obra social</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="map" class="section">
+        <div class="container">
+          <div class="map-wrapper reveal">
+            <div class="map-content">
+              <div class="badge badge-verde">Ubicación</div>
+              <h2>Consultorio en Nueva Córdoba</h2>
+              <p class="map-text">Una zona accesible, cerca del centro. La dirección exacta se confirma al coordinar el turno.</p>
+              <div class="map-info">
+                <div class="map-info-item"><span>📍</span><p>Nueva Córdoba, Córdoba Capital</p></div>
+              </div>
+              <div style="margin-top: 32px">
+                <a href="https://maps.google.com/?q=Nueva+C%C3%B3rdoba,+C%C3%B3rdoba" target="_blank" class="btn btn-primary btn-lg">Abrir en Google Maps →</a>
+              </div>
+            </div>
+            <div class="map-embed">
+              <iframe src="https://maps.google.com/maps?q=Nueva%20C%C3%B3rdoba%2C%20C%C3%B3rdoba&z=14&output=embed" loading="lazy" title="Mapa de Nueva Córdoba"></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ════════════════════════════════
+         7. FAQ
+    ════════════════════════════════ -->
+      <section id="faq" class="section">
+        <div class="container">
+          <div style="text-align: center; max-width: 600px; margin: 0 auto">
+            <div class="badge">Preguntas frecuentes</div>
+            <h2>Todo lo que necesitás saber antes de empezar</h2>
+          </div>
+
+          <div class="faq-list">
+            <div class="faq-item">
+              <div class="faq-q">¿Atendés por obra social? <span class="faq-arrow">▼</span></div>
+              <div class="faq-a">Atiendo de forma particular y entrego factura para pedir reintegro. Consultame por tu cobertura.</div>
+            </div>
+            <div class="faq-item">
+              <div class="faq-q">¿Cómo es la primera consulta? <span class="faq-arrow">▼</span></div>
+              <div class="faq-a">Charlamos sobre tus hábitos, objetivos y antecedentes, y tomamos las medidas necesarias.</div>
+            </div>
+            <div class="faq-item">
+              <div class="faq-q">¿Cada cuánto son los controles? <span class="faq-arrow">▼</span></div>
+              <div class="faq-a">Al principio cada dos o tres semanas. Después lo ajustamos según tu avance.</div>
+            </div>
+            <div class="faq-item">
+              <div class="faq-q">¿La consulta online sirve? <span class="faq-arrow">▼</span></div>
+              <div class="faq-a">Sí, para la mayoría de los casos. El seguimiento funciona muy bien a distancia.</div>
+            </div>
+            <div class="faq-item">
+              <div class="faq-q">¿Tengo que dejar de comer lo que me gusta? <span class="faq-arrow">▼</span></div>
+              <div class="faq-a">No. El plan parte de tus gustos para que puedas sostenerlo.</div>
+            </div>
+            <div class="faq-item">
+              <div class="faq-q">¿Trabajás con patologías? <span class="faq-arrow">▼</span></div>
+              <div class="faq-a">Sí, en coordinación con tu médico tratante.</div>
+            </div>
+            <div class="faq-item">
+              <div class="faq-q">¿Cómo es el proceso para comenzar? <span class="faq-arrow">▼</span></div>
+              <div class="faq-a">Escribime por WhatsApp con tu nombre y qué necesitás, y coordinamos la primera consulta.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ════════════════════════════════
+         CTA FINAL
+    ════════════════════════════════ -->
+      <section id="cta-final" class="section">
+        <div class="container">
+          <div class="cta-final-box reveal">
+            <h2>¿Querés empezar?</h2>
+            <p>
+              Dejame tu nombre y contame brevemente qué necesitás. Te respondo
+              por WhatsApp para coordinar tu primera consulta.
+            </p>
+
+            <div class="form-row">
+              <input
+                type="text"
+                id="nombre"
+                class="form-input"
+                placeholder="Tu nombre"
+                required
+              />
+            </div>
+
+            <div class="form-row">
+              <textarea
+                id="mensaje"
+                class="form-input form-textarea"
+                placeholder="¿Qué necesitás?"
+                rows="4"
+              ></textarea>
+            </div>
+
+            <button
+              onclick="enviarWhatsApp()"
+              class="btn btn-primary btn-lg"
+              style="width: 100%; text-align: center; display: block"
+              type="submit"
             >
-              ⭐ Más elegido
-            </div>
-            <div class="servicio-icon">📋</div>
-            <h3>Plan Nutricional Completo</h3>
-            <p>
-              Plan personalizado + 2 consultas de seguimiento mensuales + acceso
-              a mí por WhatsApp.
-            </p>
-            <ul class="servicio-beneficios">
-              <li class="servicio-beneficio">
-                Evaluación nutricional completa
-              </li>
-              <li class="servicio-beneficio">
-                Plan semanal con recetas incluidas
-              </li>
-              <li class="servicio-beneficio">Soporte ante dudas y cambios</li>
-              <li class="servicio-beneficio">Ajuste mensual del plan</li>
-            </ul>
-          </div>
-          <div class="servicio-card reveal reveal-delay-2">
-            <div class="s-badge">Para deportistas</div>
-            <div class="servicio-icon">💪</div>
-            <h3>Nutrición Deportiva</h3>
-            <p>
-              Optimizá tu rendimiento físico y ganá masa muscular con una
-              alimentación alineada a tu entrenamiento.
-            </p>
-            <ul class="servicio-beneficios">
-              <li class="servicio-beneficio">Plan pre y post entrenamiento</li>
-              <li class="servicio-beneficio">Suplementación guiada</li>
-              <li class="servicio-beneficio">
-                Control de composición corporal
-              </li>
-            </ul>
-          </div>
-          <div class="servicio-card reveal reveal-delay-3">
-            <div class="s-badge">Terapéutico</div>
-            <div class="servicio-icon">🩺</div>
-            <h3>Nutrición Clínica</h3>
-            <p>
-              Para manejo de patologías como diabetes, hipertensión, síndrome
-              metabólico, celiaquía y más.
-            </p>
-            <ul class="servicio-beneficios">
-              <li class="servicio-beneficio">
-                Interpretación de análisis clínicos
-              </li>
-              <li class="servicio-beneficio">Coordinación con tu médico</li>
-              <li class="servicio-beneficio">Plan terapéutico personalizado</li>
-            </ul>
-          </div>
-        </div>
-        <div class="servicios-cta reveal">
-          <a href="#cta-final" class="btn btn-primary" style="margin-top: 8px"
-            >Reservar mi consulta gratuita →</a
-          >
-        </div>
-      </div>
-    </section>
-
-    <!-- ════════════════════════════════
-     5. TESTIMONIOS
-════════════════════════════════ -->
-    <section id="testimonios" class="section">
-      <div class="container">
-        <div class="section-header">
-          <div class="badge">Resultados reales</div>
-          <h2>Lo que dicen quienes<br />ya dieron el paso</h2>
-          <p>
-            Personas como vos que decidieron cambiar y hoy no lo pueden creer.
-          </p>
-        </div>
-        <div class="testimonios-grid">
-          <div class="testimonio-card reveal">
-            <div class="resultado-chip">📉 Bajó 11kg en 4 meses</div>
-            <div class="testimonio-stars">★★★★★</div>
-            <p class="testimonio-text">
-              Probé tantas dietas que ya no creía en nada. Con Lucía fue
-              completamente distinto: comí cosas ricas, no pasé hambre y los
-              resultados llegaron sin que me diera cuenta.
-            </p>
-            <div class="testimonio-autor">
-              <div class="autor-avatar">M</div>
-              <div class="autor-info">
-                <strong>Mariana G.</strong>
-                <span>35 años · Maestra</span>
-              </div>
-            </div>
-          </div>
-          <div class="testimonio-card reveal reveal-delay-1">
-            <div class="resultado-chip">💪 Ganó 4kg de masa muscular</div>
-            <div class="testimonio-stars">★★★★★</div>
-            <p class="testimonio-text">
-              Entrenaba hace años y no veía progreso. Lucía me mostró que el 80%
-              de los resultados vienen de la alimentación. En 3 meses logré más
-              que en 2 años solo.
-            </p>
-            <div class="testimonio-autor">
-              <div class="autor-avatar">F</div>
-              <div class="autor-info">
-                <strong>Federico M.</strong>
-                <span>28 años · Contador</span>
-              </div>
-            </div>
-          </div>
-          <div class="testimonio-card reveal reveal-delay-2">
-            <div class="resultado-chip">❤️ Bajó el colesterol 40 puntos</div>
-            <div class="testimonio-stars">★★★★★</div>
-            <p class="testimonio-text">
-              Mi médico no lo podía creer en el control de los 3 meses. Sin
-              pastillas, solo con los cambios en la alimentación que me propuso
-              Lucía. La recomiendo infinito.
-            </p>
-            <div class="testimonio-autor">
-              <div class="autor-avatar">R</div>
-              <div class="autor-info">
-                <strong>Roberto P.</strong>
-                <span>52 años · Empresario</span>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="stats-row reveal">
-          <div class="stat-item">
-            <span class="stat-num">+500</span>
-            <div class="stat-label">pacientes atendidos</div>
-          </div>
-          <div class="stat-item">
-            <span class="stat-num">4.9</span>
-            <div class="stat-label">promedio de calificación</div>
-          </div>
-          <div class="stat-item">
-            <span class="stat-num">87%</span>
-            <div class="stat-label">logran su objetivo principal</div>
-          </div>
-          <div class="stat-item">
-            <span class="stat-num">97%</span>
-            <div class="stat-label">recomendarían el servicio</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ════════════════════════════════
-     6. SOBRE LA NUTRICIONISTA
-════════════════════════════════ -->
-    <section id="sobre" class="section">
-      <div class="container">
-        <div class="sobre-inner">
-          <div class="sobre-img-wrap reveal">
-            <div class="sobre-img">
-              👩‍⚕️
-              <p style="font-size: 0.85rem">Lic. Lucía Ferreira</p>
-            </div>
-            <div class="credencial-chip">
-              <strong>7+ años</strong>
-              <span>de experiencia</span>
-            </div>
-          </div>
-          <div class="sobre-content reveal reveal-delay-1">
-            <div class="badge">Sobre mí</div>
-            <h2>Hola, soy <em class="italic">Lucía</em> 👋</h2>
-            <p style="margin-top: 16px">
-              Soy Licenciada en Nutrición egresada de la UBA, con
-              especialización en Nutrición Deportiva y Clínica. Pero más allá de
-              los títulos, soy alguien que genuinamente disfruta acompañar a las
-              personas en uno de los cambios más transformadores de su vida.
-            </p>
-            <p>
-              Sé lo frustrante que es sentir que nada funciona, porque yo misma
-              lo viví. Por eso mi enfoque no es solo técnico: es humano,
-              empático y adaptado a la realidad de cada persona.
-            </p>
-            <p>
-              Trabajo tanto de forma presencial como online, para que la
-              distancia nunca sea una excusa para cuidarte.
-            </p>
-            <div class="sobre-creds">
-              <div class="cred-item">
-                <span class="cred-icon">🎓</span> Lic. en Nutrición – UBA
-              </div>
-              <div class="cred-item">
-                <span class="cred-icon">🏋️</span> Especialista en Nutrición
-                Deportiva – ISAK
-              </div>
-              <div class="cred-item">
-                <span class="cred-icon">🩺</span> Posgrado en Nutrición Clínica
-                y Metabólica
-              </div>
-              <div class="cred-item">
-                <span class="cred-icon">🌐</span> Consultas presenciales y
-                online disponibles
-              </div>
-              <div class="cred-item">
-                <span class="cred-icon">📅</span> Más de 7 años acompañando
-                pacientes
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ════════════════════════════════
-     7. PROCESO
-════════════════════════════════ -->
-    <section id="proceso" class="section">
-      <div class="container">
-        <div class="section-header">
-          <div class="badge">Sin vueltas</div>
-          <h2>Empezar es más simple<br />de lo que pensás</h2>
-          <p>
-            En 4 pasos fáciles, pasás de "quiero cambiar" a tener tu plan en
-            mano.
-          </p>
-        </div>
-        <div class="proceso-steps">
-          <div class="paso reveal">
-            <div class="paso-num">
-              📅
-              <div class="step-n">1</div>
-            </div>
-            <h4>Agendá tu turno</h4>
-            <p>
-              Elegí el día y horario que mejor te quede. Proceso 100% online,
-              sin filas ni esperas.
-            </p>
-          </div>
-          <div class="paso reveal reveal-delay-1">
-            <div class="paso-num">
-              💬
-              <div class="step-n">2</div>
-            </div>
-            <h4>Primera consulta</h4>
-            <p>
-              Nos conocemos, cuento cómo trabajo, evalúo tu situación y
-              definimos objetivos juntos.
-            </p>
-          </div>
-          <div class="paso reveal reveal-delay-2">
-            <div class="paso-num">
-              📋
-              <div class="step-n">3</div>
-            </div>
-            <h4>Recibís tu plan</h4>
-            <p>
-              En 48hs tenés tu plan nutricional personalizado, con recetas y
-              guías adaptadas a vos.
-            </p>
-          </div>
-          <div class="paso reveal reveal-delay-3">
-            <div class="paso-num">
-              🚀
-              <div class="step-n">4</div>
-            </div>
-            <h4>Seguimiento continuo</h4>
-            <p>
-              Ajustes mensuales, soporte por WhatsApp y consultas de revisión
-              para que no te frenes.
+              Pedir turno por WhatsApp →
+            </button>
+            <p style="font-size: 0.75rem; margin-top: 12px; color: #bbb">
+              Al enviar, se abre WhatsApp con tu mensaje.
             </p>
           </div>
         </div>
-        <div class="proceso-cta reveal">
-          <a href="#cta-final" class="btn btn-primary btn-lg"
-            >Quiero empezar ahora →</a
-          >
-        </div>
-      </div>
-    </section>
-
-    <!-- ════════════════════════════════
-     CTA INTERMEDIO
-════════════════════════════════ -->
-    <section id="cta-medio" class="section">
-      <div class="container" style="position: relative">
-        <h2 class="reveal">¿Seguís esperando el momento perfecto?</h2>
-        <p class="reveal">
-          El mejor momento para empezar fue ayer. El segundo mejor momento es
-          hoy. La primera consulta es completamente gratis, sin compromiso.
-        </p>
-        <div class="cta-btns reveal">
-          <a href="#cta-final" class="btn btn-white btn-lg"
-            >Reservar mi consulta gratis →</a
-          >
-          <a href="#servicios" class="btn btn-outline-white btn-lg"
-            >Ver mis servicios</a
-          >
-        </div>
-        <p class="cta-guarantee reveal">
-          🔒 <span>Sin tarjeta de crédito.</span> Sin compromiso. Cancelás
-          cuando quieras.
-        </p>
-      </div>
-    </section>
-
-    <!-- ════════════════════════════════
-     9. OBJECIONES
-════════════════════════════════ -->
-    <section id="objeciones" class="section">
-      <div class="container">
-        <div class="section-header">
-          <div class="badge">Lo que quizás estás pensando</div>
-          <h2>Entiendo tus dudas.<br />Las respondo con honestidad.</h2>
-        </div>
-        <div class="objeciones-grid">
-          <div class="objecion-card reveal">
-            <div class="obj-q">¿Es caro? No tengo mucho presupuesto.</div>
-            <p class="obj-a">
-              Tengo opciones para diferentes presupuestos. Además, pensalo así:
-              lo que gastás en productos milagro, suplementos que no necesitás o
-              comida de más lo podés invertir en algo que realmente funciona. Y
-              empezamos con una consulta gratuita.
-            </p>
-          </div>
-          <div class="objecion-card reveal reveal-delay-1">
-            <div class="obj-q">¿Y si no me funciona a mí?</div>
-            <p class="obj-a">
-              Entiendo el escepticismo, especialmente si probaste muchas cosas.
-              Mi enfoque es totalmente distinto porque está basado en vos, no en
-              una fórmula genérica. Más del 87% de mis pacientes logran su
-              objetivo principal.
-            </p>
-          </div>
-          <div class="objecion-card reveal reveal-delay-2">
-            <div class="obj-q">
-              No tengo tiempo para cocinar ni seguir un plan.
-            </div>
-            <p class="obj-a">
-              Justamente por eso adapto el plan a tu realidad. Si tenés 20
-              minutos para cocinar, trabajo con eso. Si comés fuera de casa, te
-              enseño a elegir bien. No pido que cambies tu vida, sino que la
-              mejores un poco.
-            </p>
-          </div>
-          <div class="objecion-card reveal reveal-delay-1">
-            <div class="obj-q">¿No puedo hacer esto solo con internet?</div>
-            <p class="obj-a">
-              Técnicamente sí, pero la información en internet es genérica y
-              muchas veces contradictoria. Un plan personalizado, que tenga en
-              cuenta TU cuerpo y TU situación, hace una diferencia enorme en los
-              resultados.
-            </p>
-          </div>
-          <div class="objecion-card reveal reveal-delay-2">
-            <div class="obj-q">¿Funciona en formato online?</div>
-            <p class="obj-a">
-              Totalmente. Trabajo con pacientes online hace años y los
-              resultados son iguales. Todo el proceso (consulta, plan,
-              seguimiento) se hace de forma remota, cómoda y eficiente.
-            </p>
-          </div>
-          <div class="objecion-card reveal reveal-delay-3">
-            <div class="obj-q">¿Tengo que dejar de comer lo que me gusta?</div>
-            <p class="obj-a">
-              Para nada. Mi filosofía es todo lo contrario: si te prohíbo lo que
-              amás, no vas a durar ni un mes. Trabajo con tus gustos, no contra
-              ellos. Comer sano puede ser rico.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ════════════════════════════════
-     10. FAQ
-════════════════════════════════ -->
-    <section id="faq" class="section">
-      <div class="container">
-        <div class="section-header">
-          <div class="badge">Preguntas frecuentes</div>
-          <h2>Todo lo que necesitás saber antes de empezar</h2>
-        </div>
-        <div class="faq-list">
-          <div class="faq-item">
-            <div class="faq-q">
-              ¿Cómo funciona la primera consulta gratuita?
-              <span class="faq-arrow">▼</span>
-            </div>
-            <div class="faq-a">
-              Es una videollamada de 20 minutos donde me contás tu situación,
-              objetivos y dudas. Yo te explico cómo trabajo y evaluamos si somos
-              un buen match. Sin compromiso de contratar nada.
-            </div>
-          </div>
-          <div class="faq-item">
-            <div class="faq-q">
-              ¿Cuánto tarda en verse resultados?
-              <span class="faq-arrow">▼</span>
-            </div>
-            <div class="faq-a">
-              Depende del objetivo, pero en general empezás a sentir diferencias
-              en energía y bienestar en las primeras 2-3 semanas. Cambios en el
-              peso suelen verse de forma sostenida a partir del mes.
-            </div>
-          </div>
-          <div class="faq-item">
-            <div class="faq-q">
-              ¿Las consultas son presenciales u online?
-              <span class="faq-arrow">▼</span>
-            </div>
-            <div class="faq-a">
-              Ambas opciones están disponibles. Trabajo de forma presencial en
-              CABA y online para todo el país y el exterior. Las consultas
-              online son igual de efectivas y mucho más cómodas.
-            </div>
-          </div>
-          <div class="faq-item">
-            <div class="faq-q">
-              ¿Cuántas consultas necesito por mes?
-              <span class="faq-arrow">▼</span>
-            </div>
-            <div class="faq-a">
-              Generalmente empezamos con 2 consultas el primer mes y después
-              ajustamos según cómo vaya el proceso. Algunos pacientes pasan a 1
-              consulta mensual de seguimiento luego de establecidos los hábitos.
-            </div>
-          </div>
-          <div class="faq-item">
-            <div class="faq-q">
-              ¿Puedo contactarte entre consultas?
-              <span class="faq-arrow">▼</span>
-            </div>
-            <div class="faq-a">
-              Sí. Todos mis pacientes tienen acceso a consultas rápidas por
-              WhatsApp para dudas puntuales entre sesiones. No estás solo/a en
-              el proceso.
-            </div>
-          </div>
-          <div class="faq-item">
-            <div class="faq-q">
-              ¿Trabajás con personas con patologías o restricciones
-              alimentarias? <span class="faq-arrow">▼</span>
-            </div>
-            <div class="faq-a">
-              Sí, tengo formación en nutrición clínica. Trabajo con diabetes,
-              hipertensión, hipotiroidismo, celiaquía, síndrome de intestino
-              irritable, entre otras condiciones. Siempre en coordinación con tu
-              médico tratante.
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ════════════════════════════════
-     CTA FINAL
-════════════════════════════════ -->
-    <section id="cta-final" class="section">
-      <div class="container">
-        <div class="cta-final-box reveal">
-          <h2>¿Listo/a para empezar?</h2>
-          <p>
-            Dejame tu nombre y contame brevemente qué necesitás. Te respondo por
-            WhatsApp para coordinar tu consulta inicial gratuita.
-          </p>
-
-          <div class="form-row">
-            <input
-              type="text"
-              id="nombre"
-              class="form-input"
-              placeholder="Tu nombre"
-            />
-          </div>
-
-          <div class="form-row">
-            <textarea
-              id="mensaje"
-              class="form-input form-textarea"
-              placeholder="Contame qué necesitás"
-              rows="5"
-            ></textarea>
-          </div>
-
-          <button
-            onclick="enviarWhatsApp()"
-            class="btn btn-primary btn-lg"
-            style="width: 100%; text-align: center; display: block"
-          >
-            Reservar mi consulta gratuita →
-          </button>
-        </div>
-      </div>
-    </section>
+      </section>
+    </main>
 
     <!-- FOOTER -->
     <footer>
       <div class="container">
-        <div class="footer-logo">
-          Lucía Ferreira <span>· Nutricionista</span>
-        </div>
-        <p>Lic. en Nutrición (MN 12345) · Buenos Aires, Argentina</p>
-        <p>📧 hola@luciaferreira.com.ar · 📱 +54 11 1234-5678</p>
-        <div class="footer-links">
-          <a href="#">Política de privacidad</a>
-          <a href="#">Términos de uso</a>
-          <a href="#">Instagram</a>
-          <a href="#">LinkedIn</a>
-        </div>
-        <p style="margin-top: 20px; font-size: 0.75rem; opacity: 0.4">
-          © 2025 Lucía Ferreira Nutricionista. Todos los derechos reservados.
-        </p>
+        <p>Lic. en Nutrición · Córdoba, Argentina</p>
+        <p style="margin-top: 6px">Atención presencial y online</p>
+        <p style="margin-top: 20px; font-size: 0.72rem; opacity: 0.5">Sitio de demostración: la profesional y sus datos son ficticios. Fotos de ejemplo de Unsplash.</p>
       </div>
     </footer>
 
     <!-- WHATSAPP FLOAT -->
     <a
       class="wa-float"
-      href="https://wa.me/5493571457461?text=Hola%20Lucía!%20Vi%20tu%20web%20y%20quiero%20saber%20más%20sobre%20los%20servicios."
+      href="https://wa.me/5493571457461?text=Hola%2C%20vi%20la%20web%20y%20quiero%20consultar%20por%20un%20turno."
       target="_blank"
       aria-label="Contactar por WhatsApp"
     >
@@ -817,7 +362,7 @@
             }
           })
         },
-        { threshold: 0.12 }
+        { threshold: 0.1 }
       )
       reveals.forEach(el => observer.observe(el))
 
@@ -834,44 +379,54 @@
 
       // Nav highlight on scroll
       const sections = document.querySelectorAll('section[id]')
+      const navLinkAnchors = document.querySelectorAll('.nav-links a')
+
       window.addEventListener('scroll', () => {
         const scrollY = window.pageYOffset
+
+        // resetear colores
+        navLinkAnchors.forEach(link => {
+          link.style.color = ''
+        })
+
+        let activeFound = false
+
         sections.forEach(sec => {
           const top = sec.offsetTop - 80
           const height = sec.offsetHeight
           const id = sec.getAttribute('id')
+
           const link = document.querySelector(`.nav-links a[href="#${id}"]`)
+
           if (link && scrollY >= top && scrollY < top + height) {
-            document
-              .querySelectorAll('.nav-links a')
-              .forEach(a => (a.style.color = ''))
             link.style.color = 'var(--verde)'
+            activeFound = true
           }
         })
+
+        // si estás arriba del hero/no hay sección activa
+        if (!activeFound) {
+          navLinkAnchors.forEach(link => {
+            link.style.color = ''
+          })
+        }
       })
 
       // WhatsApp form submission
       function enviarWhatsApp() {
-        const nombre = document.getElementById('nombre').value
-        const mensaje = document.getElementById('mensaje').value
-
-        const texto = `Hola, mi nombre es ${nombre}. ${mensaje}`
-
-        // Reemplazá el número por el tuyo con código de país
+        const nombre = document.getElementById('nombre').value.trim()
+        const mensaje = document.getElementById('mensaje').value.trim()
+        const texto = `Hola, mi nombre es ${nombre || '(no especificado)'}. ${mensaje}`
         const numero = '5493571457461'
-
         const url = `https://wa.me/${numero}?text=${encodeURIComponent(texto)}`
-
         window.open(url, '_blank')
       }
 
+      // Hamburger menu
       const hamburger = document.querySelector('.hamburger')
       const navLinks = document.querySelector('.nav-links')
-
       hamburger.addEventListener('click', () => {
         navLinks.classList.toggle('active')
-
-        // Cambia icono ☰ / ✕
         hamburger.textContent = navLinks.classList.contains('active')
           ? '✕'
           : '☰'
