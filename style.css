@@ -197,7 +197,8 @@ nav {
   color: var(--verde);
 }
 
-@media (max-width: 768px) {
+/* El menú completo no entra en una línea por debajo de 1024px */
+@media (max-width: 1024px) {
   .hamburger {
     display: block;
   }
@@ -220,6 +221,9 @@ nav {
   .nav-links.active {
     display: flex;
   }
+}
+
+@media (max-width: 768px) {
 
   .hero-img-wrap {
     width: 100%;
